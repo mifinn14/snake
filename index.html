@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>SNAKE</h1>
+      <p class="hint">Steuerung: Pfeiltasten oder WASD</p>
+
+      <div class="stats">
+        <p>Punkte: <strong id="score">0</strong></p>
+        <p id="status">Laeuft</p>
+      </div>
+
+      <div id="board" class="board" aria-label="Snake Spielfeld"></div>
+
+      <div class="actions">
+        <button id="restartBtn" class="btn btn-primary" type="button">Neu starten</button>
+        <button id="pauseBtn" class="btn" type="button">Pause</button>
+      </div>
+
+      <div class="mobile-controls" aria-label="Mobile Steuerung">
+        <button class="btn" type="button" data-dir="up">&uarr;</button>
+        <div class="mobile-row">
+          <button class="btn" type="button" data-dir="left">&larr;</button>
+          <button class="btn" type="button" data-dir="down">&darr;</button>
+          <button class="btn" type="button" data-dir="right">&rarr;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
